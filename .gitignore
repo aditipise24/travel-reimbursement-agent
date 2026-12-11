@@ -1,0 +1,36 @@
+# Python virtual environment
+.venv/
+venv/
+
+# API keys and credentials
+.env
+.env.*
+
+# Python cache and generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code local configuration
+.vscode/
+
+# Codex local configuration
+.codex/
+
+# macOS generated files
+.DS_Store
+
+# Assignment reference PDF
+*.pdf
+
+# Temporary files and logs
+*.log
+*.tmp
